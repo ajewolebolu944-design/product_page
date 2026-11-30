@@ -1,0 +1,57 @@
+body{
+    padding-top: 50px;
+}
+
+div{
+    background-image: url(img12.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+}
+
+nav{
+    background: yellow;
+    text-align: center;
+    padding: 14px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+}
+
+nav a{
+    color: darkblue;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    font-size: 18px;
+}
+
+
+h1{
+    text-align: center;
+    color: rgb(207, 207, 54);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+h3{
+    text-align: center;
+    color: rgb(207, 207, 54);
+    font-family: cursive;
+}
+h2{
+    color: rgb(131, 131, 6);
+}
+
+p{
+    color: rgb(131, 131, 6);
+}
+
+   h4{
+    text-align: right;
+    font-family:monospace;
+    color: brown;
+   }

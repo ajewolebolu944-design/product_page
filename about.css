@@ -1,0 +1,13 @@
+body{
+    padding-top: 50px;
+}
+
+div{
+    background-image: url(img13.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+}
+
+
